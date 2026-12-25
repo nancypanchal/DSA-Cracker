@@ -8,6 +8,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/nancypanchal/DSA-Cracker/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/nancypanchal/DSA-Cracker/tree/master/0027-remove-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/nancypanchal/DSA-Cracker/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0905-sort-array-by-parity](https://github.com/nancypanchal/DSA-Cracker/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/nancypanchal/DSA-Cracker/tree/master/0922-sort-array-by-parity-ii) |
 ## Hash Table
 |  |
@@ -19,6 +20,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/nancypanchal/DSA-Cracker/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/nancypanchal/DSA-Cracker/tree/master/0027-remove-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/nancypanchal/DSA-Cracker/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0905-sort-array-by-parity](https://github.com/nancypanchal/DSA-Cracker/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/nancypanchal/DSA-Cracker/tree/master/0922-sort-array-by-parity-ii) |
 ## Binary Search
 |  |
@@ -27,5 +29,6 @@
 ## Sorting
 |  |
 | ------- |
+| [0905-sort-array-by-parity](https://github.com/nancypanchal/DSA-Cracker/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/nancypanchal/DSA-Cracker/tree/master/0922-sort-array-by-parity-ii) |
 <!---LeetCode Topics End-->
