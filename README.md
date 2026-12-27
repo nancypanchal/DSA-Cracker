@@ -11,10 +11,12 @@
 | [0189-rotate-array](https://github.com/nancypanchal/DSA-Cracker/tree/master/0189-rotate-array) |
 | [0905-sort-array-by-parity](https://github.com/nancypanchal/DSA-Cracker/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/nancypanchal/DSA-Cracker/tree/master/0922-sort-array-by-parity-ii) |
+| [2570-merge-two-2d-arrays-by-summing-values](https://github.com/nancypanchal/DSA-Cracker/tree/master/2570-merge-two-2d-arrays-by-summing-values) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/nancypanchal/DSA-Cracker/tree/master/0001-two-sum) |
+| [2570-merge-two-2d-arrays-by-summing-values](https://github.com/nancypanchal/DSA-Cracker/tree/master/2570-merge-two-2d-arrays-by-summing-values) |
 ## Two Pointers
 |  |
 | ------- |
@@ -25,6 +27,7 @@
 | [0189-rotate-array](https://github.com/nancypanchal/DSA-Cracker/tree/master/0189-rotate-array) |
 | [0905-sort-array-by-parity](https://github.com/nancypanchal/DSA-Cracker/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/nancypanchal/DSA-Cracker/tree/master/0922-sort-array-by-parity-ii) |
+| [2570-merge-two-2d-arrays-by-summing-values](https://github.com/nancypanchal/DSA-Cracker/tree/master/2570-merge-two-2d-arrays-by-summing-values) |
 ## Binary Search
 |  |
 | ------- |
