@@ -12,6 +12,7 @@
 | [0189-rotate-array](https://github.com/nancypanchal/DSA-Cracker/tree/master/0189-rotate-array) |
 | [0905-sort-array-by-parity](https://github.com/nancypanchal/DSA-Cracker/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/nancypanchal/DSA-Cracker/tree/master/0922-sort-array-by-parity-ii) |
+| [2149-rearrange-array-elements-by-sign](https://github.com/nancypanchal/DSA-Cracker/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2570-merge-two-2d-arrays-by-summing-values](https://github.com/nancypanchal/DSA-Cracker/tree/master/2570-merge-two-2d-arrays-by-summing-values) |
 ## Hash Table
 |  |
@@ -29,6 +30,7 @@
 | [0189-rotate-array](https://github.com/nancypanchal/DSA-Cracker/tree/master/0189-rotate-array) |
 | [0905-sort-array-by-parity](https://github.com/nancypanchal/DSA-Cracker/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/nancypanchal/DSA-Cracker/tree/master/0922-sort-array-by-parity-ii) |
+| [2149-rearrange-array-elements-by-sign](https://github.com/nancypanchal/DSA-Cracker/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2570-merge-two-2d-arrays-by-summing-values](https://github.com/nancypanchal/DSA-Cracker/tree/master/2570-merge-two-2d-arrays-by-summing-values) |
 ## Binary Search
 |  |
@@ -48,4 +50,8 @@
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/nancypanchal/DSA-Cracker/tree/master/0125-valid-palindrome) |
+## Simulation
+|  |
+| ------- |
+| [2149-rearrange-array-elements-by-sign](https://github.com/nancypanchal/DSA-Cracker/tree/master/2149-rearrange-array-elements-by-sign) |
 <!---LeetCode Topics End-->
