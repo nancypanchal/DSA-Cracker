@@ -10,6 +10,7 @@
 | [0088-merge-sorted-array](https://github.com/nancypanchal/DSA-Cracker/tree/master/0088-merge-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/nancypanchal/DSA-Cracker/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/nancypanchal/DSA-Cracker/tree/master/0189-rotate-array) |
+| [0303-range-sum-query-immutable](https://github.com/nancypanchal/DSA-Cracker/tree/master/0303-range-sum-query-immutable) |
 | [0905-sort-array-by-parity](https://github.com/nancypanchal/DSA-Cracker/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/nancypanchal/DSA-Cracker/tree/master/0922-sort-array-by-parity-ii) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/nancypanchal/DSA-Cracker/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -54,4 +55,12 @@
 |  |
 | ------- |
 | [2149-rearrange-array-elements-by-sign](https://github.com/nancypanchal/DSA-Cracker/tree/master/2149-rearrange-array-elements-by-sign) |
+## Design
+|  |
+| ------- |
+| [0303-range-sum-query-immutable](https://github.com/nancypanchal/DSA-Cracker/tree/master/0303-range-sum-query-immutable) |
+## Prefix Sum
+|  |
+| ------- |
+| [0303-range-sum-query-immutable](https://github.com/nancypanchal/DSA-Cracker/tree/master/0303-range-sum-query-immutable) |
 <!---LeetCode Topics End-->
