@@ -15,6 +15,7 @@
 | [0922-sort-array-by-parity-ii](https://github.com/nancypanchal/DSA-Cracker/tree/master/0922-sort-array-by-parity-ii) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/nancypanchal/DSA-Cracker/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2570-merge-two-2d-arrays-by-summing-values](https://github.com/nancypanchal/DSA-Cracker/tree/master/2570-merge-two-2d-arrays-by-summing-values) |
+| [2574-left-and-right-sum-differences](https://github.com/nancypanchal/DSA-Cracker/tree/master/2574-left-and-right-sum-differences) |
 ## Hash Table
 |  |
 | ------- |
@@ -63,4 +64,5 @@
 |  |
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/nancypanchal/DSA-Cracker/tree/master/0303-range-sum-query-immutable) |
+| [2574-left-and-right-sum-differences](https://github.com/nancypanchal/DSA-Cracker/tree/master/2574-left-and-right-sum-differences) |
 <!---LeetCode Topics End-->
