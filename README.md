@@ -53,6 +53,7 @@
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/nancypanchal/DSA-Cracker/tree/master/0125-valid-palindrome) |
+| [2483-minimum-penalty-for-a-shop](https://github.com/nancypanchal/DSA-Cracker/tree/master/2483-minimum-penalty-for-a-shop) |
 | [2559-count-vowel-strings-in-ranges](https://github.com/nancypanchal/DSA-Cracker/tree/master/2559-count-vowel-strings-in-ranges) |
 ## Simulation
 |  |
@@ -66,6 +67,7 @@
 |  |
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/nancypanchal/DSA-Cracker/tree/master/0303-range-sum-query-immutable) |
+| [2483-minimum-penalty-for-a-shop](https://github.com/nancypanchal/DSA-Cracker/tree/master/2483-minimum-penalty-for-a-shop) |
 | [2559-count-vowel-strings-in-ranges](https://github.com/nancypanchal/DSA-Cracker/tree/master/2559-count-vowel-strings-in-ranges) |
 | [2574-left-and-right-sum-differences](https://github.com/nancypanchal/DSA-Cracker/tree/master/2574-left-and-right-sum-differences) |
 <!---LeetCode Topics End-->
