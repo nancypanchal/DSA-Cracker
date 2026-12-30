@@ -18,11 +18,13 @@
 | [2559-count-vowel-strings-in-ranges](https://github.com/nancypanchal/DSA-Cracker/tree/master/2559-count-vowel-strings-in-ranges) |
 | [2570-merge-two-2d-arrays-by-summing-values](https://github.com/nancypanchal/DSA-Cracker/tree/master/2570-merge-two-2d-arrays-by-summing-values) |
 | [2574-left-and-right-sum-differences](https://github.com/nancypanchal/DSA-Cracker/tree/master/2574-left-and-right-sum-differences) |
+| [2848-points-that-intersect-with-cars](https://github.com/nancypanchal/DSA-Cracker/tree/master/2848-points-that-intersect-with-cars) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/nancypanchal/DSA-Cracker/tree/master/0001-two-sum) |
 | [2570-merge-two-2d-arrays-by-summing-values](https://github.com/nancypanchal/DSA-Cracker/tree/master/2570-merge-two-2d-arrays-by-summing-values) |
+| [2848-points-that-intersect-with-cars](https://github.com/nancypanchal/DSA-Cracker/tree/master/2848-points-that-intersect-with-cars) |
 ## Two Pointers
 |  |
 | ------- |
@@ -72,6 +74,7 @@
 | [2483-minimum-penalty-for-a-shop](https://github.com/nancypanchal/DSA-Cracker/tree/master/2483-minimum-penalty-for-a-shop) |
 | [2559-count-vowel-strings-in-ranges](https://github.com/nancypanchal/DSA-Cracker/tree/master/2559-count-vowel-strings-in-ranges) |
 | [2574-left-and-right-sum-differences](https://github.com/nancypanchal/DSA-Cracker/tree/master/2574-left-and-right-sum-differences) |
+| [2848-points-that-intersect-with-cars](https://github.com/nancypanchal/DSA-Cracker/tree/master/2848-points-that-intersect-with-cars) |
 ## Counting
 |  |
 | ------- |
