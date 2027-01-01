@@ -16,6 +16,7 @@
 | [1854-maximum-population-year](https://github.com/nancypanchal/DSA-Cracker/tree/master/1854-maximum-population-year) |
 | [2100-find-good-days-to-rob-the-bank](https://github.com/nancypanchal/DSA-Cracker/tree/master/2100-find-good-days-to-rob-the-bank) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/nancypanchal/DSA-Cracker/tree/master/2149-rearrange-array-elements-by-sign) |
+| [2381-shifting-letters-ii](https://github.com/nancypanchal/DSA-Cracker/tree/master/2381-shifting-letters-ii) |
 | [2559-count-vowel-strings-in-ranges](https://github.com/nancypanchal/DSA-Cracker/tree/master/2559-count-vowel-strings-in-ranges) |
 | [2570-merge-two-2d-arrays-by-summing-values](https://github.com/nancypanchal/DSA-Cracker/tree/master/2570-merge-two-2d-arrays-by-summing-values) |
 | [2574-left-and-right-sum-differences](https://github.com/nancypanchal/DSA-Cracker/tree/master/2574-left-and-right-sum-differences) |
@@ -60,6 +61,7 @@
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/nancypanchal/DSA-Cracker/tree/master/0125-valid-palindrome) |
+| [2381-shifting-letters-ii](https://github.com/nancypanchal/DSA-Cracker/tree/master/2381-shifting-letters-ii) |
 | [2483-minimum-penalty-for-a-shop](https://github.com/nancypanchal/DSA-Cracker/tree/master/2483-minimum-penalty-for-a-shop) |
 | [2559-count-vowel-strings-in-ranges](https://github.com/nancypanchal/DSA-Cracker/tree/master/2559-count-vowel-strings-in-ranges) |
 ## Simulation
@@ -76,6 +78,7 @@
 | [0303-range-sum-query-immutable](https://github.com/nancypanchal/DSA-Cracker/tree/master/0303-range-sum-query-immutable) |
 | [1854-maximum-population-year](https://github.com/nancypanchal/DSA-Cracker/tree/master/1854-maximum-population-year) |
 | [2100-find-good-days-to-rob-the-bank](https://github.com/nancypanchal/DSA-Cracker/tree/master/2100-find-good-days-to-rob-the-bank) |
+| [2381-shifting-letters-ii](https://github.com/nancypanchal/DSA-Cracker/tree/master/2381-shifting-letters-ii) |
 | [2483-minimum-penalty-for-a-shop](https://github.com/nancypanchal/DSA-Cracker/tree/master/2483-minimum-penalty-for-a-shop) |
 | [2559-count-vowel-strings-in-ranges](https://github.com/nancypanchal/DSA-Cracker/tree/master/2559-count-vowel-strings-in-ranges) |
 | [2574-left-and-right-sum-differences](https://github.com/nancypanchal/DSA-Cracker/tree/master/2574-left-and-right-sum-differences) |
